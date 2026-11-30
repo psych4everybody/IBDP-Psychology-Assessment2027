@@ -8,7 +8,7 @@ Source: tools/content_terms.json. The script
     taught, where it is used, where to practise it);
   - adds a "Content terms" strip under the concept chips of each chapter, and
     a tag under the heading of each card where a term is taught;
-  - turns each term in the Paper 1 term bank into a tag that links back.
+  - turns each term card in the Paper 1 term bank into a tag that links back.
 Run it again after rebuilding any chapter page: it removes its own earlier
 tags first, so running it twice changes nothing.
 """
@@ -100,7 +100,7 @@ warnings = []
 for term in TERMS:
     links = []
     if term["group"] != "rm":
-        links.append(f'<a href="paper1.html#term-{term["slug"]}">Paper 1 term bank: possible questions, vocabulary and a study</a>')
+        links.append(f'<a href="paper1.html#term-{term["slug"]}">Paper 1 term card: question wording, examples, a model answer</a>')
         sc = [(n, sid) for sid, n, t in scenarios if t.lower().startswith(f"scenario {n} {term['name'].lower()}")]
         for n, sid in sorted(sc):
             links.append(f'<a href="paper1.html#{sid}">Paper 1 Section B scenario {n}</a>')
@@ -173,7 +173,7 @@ page = f"""<!DOCTYPE html>
   <div class="howto">
     <div class="step"><b>1</b><h3>Find the term</h3><p>Jump to it below. Terms are grouped by approach, the same labels Section A questions use.</p></div>
     <div class="step"><b>2</b><h3>Learn it</h3><p>"Learn it in" opens the exact card where the term is taught. "Also used in" shows other chapters that apply it.</p></div>
-    <div class="step"><b>3</b><h3>Practise it</h3><p>Each term links to its row in the Paper 1 term bank and to Section A and B practice that uses it.</p></div>
+    <div class="step"><b>3</b><h3>Practise it</h3><p>Each term links to its card in the Paper 1 term bank and to Section A and B practice that uses it.</p></div>
   </div>
   <div class="section-label">Two kinds of tag</div>
   <div class="panel ct-key">
@@ -237,15 +237,16 @@ s = re.sub(r'<p class="small" data-ct>.*?</p>\n?', "", s, flags=re.S)
 for t in TERMS:
     if t["group"] == "rm":
         continue
-    m = re.search(r'<tr([^>]*?)data-term="' + re.escape(html.escape(t["bank"], quote=True)) + r'"([^>]*)>', s)
+    m = re.search(r'<(?:tr|details)([^>]*?)data-term="' + re.escape(html.escape(t["bank"], quote=True)) + r'"([^>]*)>', s)
     if not m:
         sys.exit(f"Term bank row not found: {t['bank']}")
     row = m.group(0)
     if 'id="term-' not in row:
-        s = s[:m.start()] + row.replace("<tr", f'<tr id="term-{t["slug"]}"', 1) + s[m.end():]
-        m = re.search(r'<tr id="term-' + t["slug"] + r'"[^>]*>', s)
-    k = re.compile(r'<td class="key">.*?</td>', re.S).search(s, m.end())
-    s = s[:k.start()] + f'<td class="key">{tag(t, label=t["bank"])}</td>' + s[k.end():]
+        el = "tr" if row.startswith("<tr") else "details"
+        s = s[:m.start()] + row.replace("<" + el, f'<{el} id="term-{t["slug"]}"', 1) + s[m.end():]
+        m = re.search(r'<(?:tr|details) id="term-' + t["slug"] + r'"[^>]*>', s)
+    k = re.compile(r'<(td|p) class="key">.*?</\1>', re.S).search(s, m.end())
+    s = s[:k.start()] + f'<{k.group(1)} class="key">{tag(t, label=t["bank"])}</{k.group(1)}>' + s[k.end():]
 anchor = '<p class="small">The 27 core content terms from the guide are here'
 i = s.find(anchor)
 if i >= 0:
