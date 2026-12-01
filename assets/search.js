@@ -28,7 +28,8 @@
       tools: [
         { t: "Test conditions", s: "Sit a paper or section under exam conditions", h: seg + "test.html", k: "test conditions exam timed paper practice mock" },
         { t: "Worksheets", s: "All chapter worksheets", h: seg + "worksheets.html", k: "worksheets chapters reading key studies" },
-        { t: "Content terms", s: "The Section A content terms and research methodology terms", h: seg + "content-terms.html", k: "content terms section a definitions glossary" }
+        { t: "Content terms", s: "The Section A content terms and research methodology terms", h: seg + "content-terms.html", k: "content terms section a definitions glossary" },
+        { t: "My notes", s: "Your own notes and notebooks, saved in this browser", h: seg + "notes.html", k: "my notes notebook notebooks jot write backup" }
       ]
     }
   };
@@ -153,9 +154,14 @@
     return html;
   }
 
+  // The student's own notes (notes.js on the IBDP site) come first, up to three
+  function notesFor(q) {
+    try { return window.DPNotes && window.DPNotes.siteResults ? window.DPNotes.siteResults(q, 3) : []; } catch (x) { return []; }
+  }
+
   function href(e) { return e.tool ? e.h : SITE.base + e.h; }
   function practice(e) {
-    if (e.tool) return null;
+    if (e.tool || e.note) return null;
     if (e.p) return { h: SITE.base + e.p, l: e.pl || "Practice" };
     if (SITE.practice && e.n) return { h: SITE.practice(e), l: "Practice " + e.n };
     return null;
@@ -186,14 +192,14 @@
 
   function render(q) {
     if (!q.trim()) { list.innerHTML = ""; status.textContent = SITE.tips; shown = []; sel = -1; return; }
-    shown = search(q); sel = shown.length ? 0 : -1;
+    shown = notesFor(q).concat(search(q)); sel = shown.length ? 0 : -1;
     var a = alias(q), direct = a ? rawSearch(norm(q)).length : 1;
     status.textContent = !shown.length ? "No matches. Check the spelling, or try a shorter word."
       : (a && !direct ? "The notes don\u2019t name " + a.name.charAt(0).toUpperCase() + a.name.slice(1) + ". Showing \u201c" + a.to + "\u201d, the idea their research is known for." : "");
     list.innerHTML = shown.map(function (e, i) {
-      var title = e.tool ? esc(e.t) : esc((e.n ? e.n + " " : "") + e.t) + (e.s ? ' <span class="sx-sep">&rsaquo;</span> ' + esc(e.s) : "");
+      var title = e.tool || e.note ? esc(e.t) : esc((e.n ? e.n + " " : "") + e.t) + (e.s ? ' <span class="sx-sep">&rsaquo;</span> ' + esc(e.s) : "");
       var where = e.tool ? "Study tool" : esc(e.u), pr = practice(e);
-      return '<li class="sx-item' + (i === sel ? " on" : "") + '" data-i="' + i + '">' +
+      return '<li class="sx-item' + (e.note ? " sx-note" : "") + (i === sel ? " on" : "") + '" data-i="' + i + '">' +
         '<a class="sx-main" href="' + esc(href(e)) + '"><span class="sx-where">' + where + '</span>' +
         '<span class="sx-title">' + title + '</span><span class="sx-snip">' + snippet(e, q) + '</span></a>' +
         (pr ? '<a class="sx-prac" href="' + esc(pr.h) + '">' + esc(pr.l) + '</a>' : "") + '</li>';
@@ -233,6 +239,7 @@
     "#sx .sx-where{display:block;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#5d6b82;font-weight:700}" +
     "#sx .sx-title{display:block;font-weight:700;font-size:15.5px;margin:2px 0 3px}#sx .sx-sep{color:#C55A11}" +
     "#sx .sx-snip{display:block;font-size:13.5px;color:#4a5568;line-height:1.45}" +
+    "#sx .sx-note .sx-where{color:#a14a22}#sx .sx-note .sx-where::before{content:'\\270E  '}" +
     "#sx mark{background:#fbe2cf;color:inherit;border-radius:3px;padding:0 1px}" +
     "#sx .sx-prac{flex-shrink:0;align-self:center;margin-right:6px;font-size:12.5px;font-weight:700;color:" + C[0] + ";text-decoration:none;border:1px solid " + C[2] + ";border-radius:8px;padding:6px 9px;background:#fff;white-space:nowrap}" +
     "#sx .sx-prac:hover{background:" + C[0] + ";color:#fff}" +
@@ -247,6 +254,7 @@
     "html[data-theme=dark] #sx .sx-where,html[data-theme=dark] #sx .sx-status,html[data-theme=dark] #sx .sx-foot{color:#a9b4bb}" +
     "html[data-theme=dark] #sx .sx-snip{color:#c3ccd2}" +
     "html[data-theme=dark] #sx .sx-item.on{background:#2c3d48}" +
+    "html[data-theme=dark] #sx .sx-note .sx-where{color:#e8a07a}" +
     "html[data-theme=dark] #sx mark{background:#6b4a2e;color:#fff}" +
     "html[data-theme=dark] #sx .sx-prac{background:#283039;color:#9fc4d6;border-color:#46606d}" +
     "html[data-theme=dark] #sx .sx-prac:hover{background:#4f7a8e;color:#fff}" +
