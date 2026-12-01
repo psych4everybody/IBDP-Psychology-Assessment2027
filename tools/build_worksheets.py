@@ -426,6 +426,7 @@ def page(d, code):
 
 <script src="assets/site.js"></script>
 <script src="assets/search.js" defer></script>
+<script src="assets/notes.js" defer></script>
 <script src="assets/countdown.js" defer></script>
 </body>
 </html>

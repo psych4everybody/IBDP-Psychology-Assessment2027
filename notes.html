@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My notes | IB Psychology 2027 Revision</title>
+<meta name="description" content="Your own revision notes for IB Psychology (first assessment 2027): notebooks, search, and links back to the page each note was written on. Saved in your browser only.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Jost:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/notes.css">
+<link rel="stylesheet" href="assets/dark.css">
+<script src="assets/settings.js" data-dark></script>
+</head>
+<body class="notespage">
+
+<header class="hero">
+  <div class="eyebrow">IB Psychology &nbsp;|&nbsp; First assessment 2027 &nbsp;|&nbsp; My notes</div>
+  <h1>My notes</h1>
+  <p class="subtitle">Everything you have jotted down while revising, sorted into notebooks. Each note links back to the page you wrote it on.</p>
+  <div class="hero-actions">
+    <a class="btn btn-ghost" href="index.html">&larr; All papers</a>
+    <a class="btn btn-ghost" href="worksheets.html">Worksheets</a>
+    <a class="btn btn-ghost" href="cram.html">Cram mode</a>
+  </div>
+</header>
+
+<main class="wrap nt-wrap">
+
+  <div class="nt-backup" id="ntBackup">
+    <div class="nt-bk-text">
+      <b>Your notes are saved in this browser only.</b>
+      <span id="ntBkStatus"></span>
+      They do not move to your other devices, and clearing your browser data deletes them. Download a backup now and then, and restore it on another device or browser.
+    </div>
+    <div class="nt-bk-btns">
+      <button type="button" class="btn btn-dark" id="ntExport">Download backup</button>
+      <label class="btn btn-line nt-file">Restore from backup<input type="file" id="ntImport" accept=".json,application/json"></label>
+      <button type="button" class="btn btn-line" id="ntText">Download as text</button>
+    </div>
+    <div class="nt-bk-msg" id="ntMsg" aria-live="polite"></div>
+  </div>
+
+  <div class="nt-app" id="ntApp">
+    <aside class="nt-books" aria-label="Notebooks">
+      <h2 class="nt-h">Notebooks</h2>
+      <ul id="ntBooks"></ul>
+      <form id="ntAddBook" class="nt-addbook">
+        <label class="dn-sr" for="ntBookName">New notebook name</label>
+        <input id="ntBookName" maxlength="40" placeholder="New notebook, e.g. Paper 2" autocomplete="off">
+        <button type="submit">Add</button>
+      </form>
+    </aside>
+
+    <section class="nt-list" aria-label="Notes">
+      <div class="nt-listhead">
+        <input class="dn-search" id="ntSearch" type="search" placeholder="Search all your notes" aria-label="Search your notes" autocomplete="off">
+        <button type="button" class="dn-new" id="ntNew">+ New note</button>
+      </div>
+      <div class="nt-count" id="ntCount"></div>
+      <ul class="dn-list" id="ntNotes"></ul>
+    </section>
+
+    <section class="nt-edwrap" aria-label="Editor">
+      <div class="nt-placeholder" id="ntPlaceholder">
+        <p><b>Choose a note</b>, or press <b>+ New note</b>.</p>
+        <p>Tip: on any page of the site, press the pencil button at the bottom right to write a note there. Select some text on the page first and the note can quote it.</p>
+      </div>
+      <div id="ntEditor" hidden></div>
+    </section>
+  </div>
+
+</main>
+
+<footer>
+  <p>Notes stay on this device: nothing you write here is sent to your teacher or anyone else.</p>
+  <p>Based on the IB Psychology guide (first assessment 2027); not endorsed by the IB.</p>
+</footer>
+<script src="assets/site.js"></script>
+<script src="assets/doodles.js"></script>
+<script src="assets/search.js" defer></script>
+<script src="assets/notes.js" defer></script>
+<script src="assets/notes-page.js" defer></script>
+</body>
+</html>
