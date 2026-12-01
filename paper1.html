@@ -1607,6 +1607,7 @@
 <tr><td class="key">Verdict</td><td colspan="4">Which point weighed most, and the condition that decides it</td></tr>
 </tbody>
 </table></div>
+<p class="small">Want feedback on a plan? Use the fillable grid in <a href="#c-send">Plan and send</a>, further down this section, and send it to your teacher.</p>
 <h3>Sentence starters for weighing and concluding</h3>
 <div class="grid2">
 <div class="mini"><h4>Weighing (paragraph 3)</h4><ul>
@@ -1947,6 +1948,32 @@
 </table></div></div>
 </details>
 </section>
+<section class="card" data-toc="Plan and send" id="c-send">
+<div class="sec-label">Practise</div>
+<h2>Plan a question and send it in</h2>
+<p class="lede">Pick a question, plan it on the grid in seven minutes, then send the plan to your teacher for feedback. One line per box: a plan is a map of your argument, not the essay.</p>
+<p class="small">To choose a question, press <b>Plan this</b> next to any question in the practice bank or the question builder, or paste in a question your teacher set.</p>
+<div class="tool-box plan-box" id="planBox">
+<label class="pg-q">Question you are planning<textarea id="pgQuestion" maxlength="400" placeholder="Paste a question here, or press Plan this next to a question above" rows="2"></textarea></label>
+<div class="tool-row"><button class="btn btn-dark btn-sm" id="pgTimer" type="button">Start 7-minute timer</button><span aria-live="polite" class="pg-clock" id="pgClock"></span></div>
+<fieldset class="pg-thesis"><legend>Thesis</legend>
+<div class="pg-thesis-grid">
+<input aria-label="Thesis: your answer to the question" autocomplete="off" id="pgT1" maxlength="120" placeholder="Your answer to the question" type="text"/>
+<select aria-label="Thesis: how far" id="pgT2"><option value="largely">largely</option><option value="partly">partly</option><option value="to a limited extent">to a limited extent</option></select>
+<span>because</span><input aria-label="Thesis: because" autocomplete="off" class="pg-span" id="pgT3" maxlength="120" type="text"/>
+<span>but mainly when</span><input aria-label="Thesis: but mainly when" autocomplete="off" class="pg-span" id="pgT4" maxlength="120" type="text"/>
+</div>
+</fieldset>
+<fieldset class="pg-para"><legend>P1</legend><div class="pg-cells"><label>Reason (with the concept word)<textarea id="pgP1r" maxlength="120" rows="3"></textarea></label><label>Evidence<textarea id="pgP1e" maxlength="120" rows="3"></textarea></label><label>So what?<textarea id="pgP1s" maxlength="120" rows="3"></textarea></label><label>Limit<textarea id="pgP1l" maxlength="120" rows="3"></textarea></label></div></fieldset>
+<fieldset class="pg-para"><legend>P2</legend><div class="pg-cells"><label>Reason (with the concept word)<textarea id="pgP2r" maxlength="120" rows="3"></textarea></label><label>Evidence<textarea id="pgP2e" maxlength="120" rows="3"></textarea></label><label>So what?<textarea id="pgP2s" maxlength="120" rows="3"></textarea></label><label>Limit<textarea id="pgP2l" maxlength="120" rows="3"></textarea></label></div></fieldset>
+<fieldset class="pg-para"><legend>P3</legend><div class="pg-cells"><label>Reason (with the concept word)<textarea id="pgP3r" maxlength="120" rows="3"></textarea></label><label>Evidence<textarea id="pgP3e" maxlength="120" rows="3"></textarea></label><label>So what?<textarea id="pgP3s" maxlength="120" rows="3"></textarea></label><label>Limit<textarea id="pgP3l" maxlength="120" rows="3"></textarea></label></div></fieldset>
+<label class="pg-q">Verdict: which point weighed most, and the condition that decides it<textarea id="pgVerdict" maxlength="200" rows="2"></textarea></label>
+<label class="pg-min">Minutes taken<input id="pgMinutes" inputmode="numeric" max="60" min="1" type="number"/></label>
+<div class="tool-row"><button class="btn btn-primary" id="pgSend" type="button">Send my plan</button><button class="btn btn-line btn-sm" id="pgCopy" type="button">Copy plan</button><button class="btn btn-line btn-sm" id="pgClear" type="button">Clear grid</button></div>
+<p aria-live="polite" class="pg-status" id="pgStatus"></p>
+<p class="fineprint">Sending opens a Google Form in a new tab with your plan already filled in. Sign in with your school account if you are asked, check your answers, then press Submit. Nothing reaches your teacher until you press Submit on the form. Your plan stays saved in this browser until you clear it.</p>
+</div>
+</section>
 <section class="card" data-toc="Check yourself" id="c-check">
 <div class="sec-label">Check yourself</div>
 <h2>Can you...</h2>
@@ -2036,6 +2063,7 @@
 </footer>
 <script src="assets/site.js"></script>
 <script src="assets/doodles.js"></script>
+<script src="assets/plan-send.js"></script>
 <script src="assets/search.js" defer></script>
 <script src="assets/countdown.js" defer></script>
 </body>

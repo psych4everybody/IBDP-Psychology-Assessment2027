@@ -619,3 +619,24 @@ details.tcard[open]>summary{border-bottom:2px solid var(--line);border-radius:8p
   details.tcard{break-inside:avoid;}
   details.tcard .tc-body{display:block !important;}
 }
+/* Paper 1 Section C: plan and send (assets/plan-send.js) */
+.plan-box fieldset{border:0;margin:0 0 14px;padding:0;min-width:0;}
+.plan-box legend{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--navy);margin-bottom:6px;padding:0;}
+.plan-box .pg-q{margin-bottom:12px;}
+.plan-box input[type=number]{font-family:inherit;font-size:15px;padding:8px 10px;border-radius:8px;border:2px solid #9fc5c3;background:#fff;color:var(--navy);width:110px;font-weight:400;letter-spacing:0;}
+.plan-box input:focus,.plan-box textarea:focus,.plan-box select:focus{border-color:var(--teal);outline:none;}
+.pg-thesis-grid{display:grid;grid-template-columns:auto 1fr auto;gap:8px 10px;align-items:center;}
+.pg-thesis-grid #pgT1{grid-column:1 / 3;}
+.pg-thesis-grid select{width:auto !important;}
+.pg-thesis-grid .pg-span{grid-column:2 / 4;}
+.pg-thesis-grid span{font-size:15px;font-weight:600;color:var(--navy);white-space:nowrap;}
+.pg-cells{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;}
+.plan-box .pg-cells textarea{min-height:0;font-size:14.5px;line-height:1.35;resize:vertical;}
+.pg-min{margin-bottom:4px;}
+.pg-clock{font-size:15px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;}
+.pg-clock.over{color:var(--rust);}
+.pg-status{font-size:14.5px;font-weight:600;color:var(--navy);min-height:1.3em;margin:4px 0 8px;}
+.pg-status.warn{color:var(--rust);}
+.pg-plan-wrap{margin-top:6px;}
+@media (max-width:760px){.pg-cells{grid-template-columns:1fr 1fr;}}
+@media (max-width:480px){.pg-cells{grid-template-columns:1fr;}.pg-thesis-grid{grid-template-columns:1fr;}.pg-thesis-grid #pgT1,.pg-thesis-grid .pg-span{grid-column:auto;}}
