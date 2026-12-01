@@ -4,7 +4,8 @@
    The plan is saved in this browser only (localStorage, guarded).
 
    To point the button at a different Form: open the Form, choose "Get pre-filled link",
-   type a placeholder in each field, copy the link, and replace FORM and ENTRY below. */
+   type a placeholder in each field, copy the link, and replace FORM and ENTRY below.
+   The Section A and B answer boxes (answer-send.js) reuse FORM and ENTRY from here. */
 (function () {
   'use strict';
 
@@ -18,6 +19,8 @@
     verdict: 'entry.1365704054',
     minutes: 'entry.432173396'
   };
+  // Shared with answer-send.js (Section A and B answers go to this same Form).
+  window.P1_SEND_FORM = { url: FORM, entry: ENTRY };
   var KEY = 'ibdp-p1c-plan-v1';
   var PLAN_SECONDS = 7 * 60;
   var MAX_URL = 7800; // stay well under the length browsers and Google accept
