@@ -640,3 +640,14 @@ details.tcard[open]>summary{border-bottom:2px solid var(--line);border-radius:8p
 .pg-plan-wrap{margin-top:6px;}
 @media (max-width:760px){.pg-cells{grid-template-columns:1fr 1fr;}}
 @media (max-width:480px){.pg-cells{grid-template-columns:1fr;}.pg-thesis-grid{grid-template-columns:1fr;}.pg-thesis-grid #pgT1,.pg-thesis-grid .pg-span{grid-column:auto;}}
+/* Paper 1 Sections A and B: answer-and-send boxes (answer-send.js) */
+.ans-parts{display:grid;gap:12px;margin:4px 0 14px;}
+.ans-box .ans-tag{font-size:13px;color:var(--navy);}
+.ans-box .ans-tag b{display:inline-block;min-width:1.6em;text-align:center;background:var(--navy);color:#fff;border-radius:6px;padding:1px 6px;margin-right:6px;}
+.ans-box .ans-hint{font-size:13.5px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted);}
+.ans-box .ans-parts textarea{min-height:0;line-height:1.45;}
+.tc-prompts .pg-plan-wrap{margin:4px 0 2px;}
+/* Section C areas-of-study tables */
+.aos-ctx{margin-top:26px;}
+.aos-ch{display:inline-block;margin-left:4px;font-size:11px;font-weight:700;letter-spacing:.5px;color:var(--teal-2);text-decoration:none;border-bottom:1px dotted currentColor;vertical-align:middle;}
+.aos-ch:hover{color:var(--navy);}
