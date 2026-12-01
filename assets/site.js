@@ -153,23 +153,73 @@
     }
   });
 
-  // ---------- 6. random Section A question ----------
+  // ---------- 6. Section A term cards: random question, timer, filter, search ----------
   var saGo=document.getElementById('saGo');
   if(saGo){
-    var saRows=[].slice.call(document.querySelectorAll('#a-bank tr[data-q]'));
-    var saOut=document.getElementById('saOut'), saReveal=document.getElementById('saReveal'), saAns=document.getElementById('saAns');
+    var cards=[].slice.call(document.querySelectorAll('#a-bank details.tcard'));
+    var saOut=document.getElementById('saOut'), saActions=document.getElementById('saActions');
+    var saTimer=document.getElementById('saTimer'), saCheck=document.getElementById('saCheck'), saClock=document.getElementById('saClock');
     var esc=function(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;};
+    var current=null, tick=null;
+    var stopTimer=function(){if(tick){clearInterval(tick);tick=null;} saClock.textContent=''; saTimer.textContent='Start 10-minute timer';};
     saGo.addEventListener('click',function(){
-      var r=saRows[Math.floor(Math.random()*saRows.length)];
-      var qs=r.dataset.q.split('||');
-      var q=qs[Math.floor(Math.random()*qs.length)];
-      var verb=Math.random()<0.5?'Describe':'Explain';
-      q=q.replace('Describe/Explain',verb)+' [4]';
-      saOut.innerHTML='<span class="small">'+esc(r.dataset.approach)+'</span>'+esc(q);
+      current=cards[Math.floor(Math.random()*cards.length)];
+      var qs=current.dataset.q.split('||');
+      var q=qs[Math.floor(Math.random()*qs.length)]+' [4]';
+      saOut.innerHTML='<span class="small">'+esc(current.dataset.approach)+'</span>'+esc(q);
       saOut.classList.add('on');
-      saAns.innerHTML='<p><b>One good example (a study):</b> '+esc(r.dataset.study)+'</p><p><b>Key vocabulary:</b> '+esc(r.dataset.vocab)+'</p><p class="small">Check your glue sentence: does it say why your example (a study or a realistic situation) demonstrates '+esc(r.dataset.term.toLowerCase())+'?</p>';
-      saReveal.hidden=false; saReveal.open=false;
+      saActions.hidden=false; stopTimer();
     });
+    saTimer.addEventListener('click',function(){
+      if(tick){stopTimer();return;}
+      var end=Date.now()+600000;
+      var show=function(){
+        var left=Math.max(0,Math.round((end-Date.now())/1000));
+        saClock.textContent=Math.floor(left/60)+':'+('0'+left%60).slice(-2)+' left';
+        if(left===0){clearInterval(tick);tick=null;saClock.textContent='Time is up. Check your answer on the card.';saTimer.textContent='Start 10-minute timer';}
+      };
+      saTimer.textContent='Stop timer'; show(); tick=setInterval(show,1000);
+    });
+    saCheck.addEventListener('click',function(){
+      if(!current)return;
+      showAll();
+      current.open=true;
+      current.querySelectorAll('details.more').forEach(function(d){d.open=true;});
+      current.scrollIntoView({block:'start'});
+      var sm=current.querySelector('summary'); if(sm) sm.focus({preventScroll:true});
+    });
+
+    var filter='all', search=document.getElementById('tcSearch'), count=document.getElementById('tcCount');
+    var fbtns=[].slice.call(document.querySelectorAll('#a-bank .tc-filter [data-filter]'));
+    var apply=function(){
+      var q=(search.value||'').trim().toLowerCase(), n=0;
+      cards.forEach(function(c){
+        var ok=(filter==='all'||c.dataset.group===filter)&&(!q||c.textContent.toLowerCase().indexOf(q)>-1);
+        c.hidden=!ok; if(ok)n++;
+      });
+      document.querySelectorAll('#a-bank .tc-group, #a-bank .tc-list').forEach(function(el){
+        var any=[].some.call(document.querySelectorAll('#a-bank .tc-list[data-group="'+el.dataset.group+'"] details.tcard'),function(c){return !c.hidden;});
+        el.hidden=!any;
+      });
+      count.textContent=(q||filter!=='all')?(n===0?'No terms match. Try another word.':n+(n===1?' term':' terms')+' shown'):'';
+    };
+    var showAll=function(){filter='all';search.value='';fbtns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filter==='all'?'true':'false');});apply();};
+    fbtns.forEach(function(b){b.addEventListener('click',function(){
+      filter=b.dataset.filter;
+      fbtns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      apply();
+    });});
+    search.addEventListener('input',apply);
+
+    // open a card when the page is reached from a link such as paper1.html#term-schema-theory
+    var openHash=function(){
+      var id=decodeURIComponent(location.hash.slice(1)); if(!id)return;
+      var el=document.getElementById(id);
+      if(el&&el.classList.contains('tcard')){showAll();el.open=true;setTimeout(function(){el.scrollIntoView({block:'start'});},50);}
+    };
+    window.addEventListener('hashchange',openHash); window.addEventListener('popstate',openHash); openHash();
+    window.addEventListener('load',function(){setTimeout(openHash,150);});
+    document.addEventListener('click',function(ev){var l=ev.target.closest('a[href^="#term-"]');if(l)setTimeout(openHash,0);});
   }
 
   // ---------- 7. random scenario ----------

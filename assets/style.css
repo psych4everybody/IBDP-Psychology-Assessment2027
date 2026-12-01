@@ -566,3 +566,56 @@ mark.cc-over{background:#fbe0d4;} mark.cc-cause{background:#fbf1cd;} mark.cc-gen
 .tool-list em{font-style:normal;font-size:13px;color:var(--muted);}
 .tool-list b{margin-right:4px;}
 @media (max-width:640px){.order-row{grid-template-columns:1fr;gap:6px;}.order-row select{max-width:160px;}}
+
+/* SECTION A TERM CARDS (paper1.html #a-bank, built by tools/build_section_a.py) */
+.tc-tools{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 18px;margin:16px 0 8px;}
+.tc-filter{display:flex;flex-wrap:wrap;gap:8px;}
+.tc-filter .chip{cursor:pointer;font-family:inherit;}
+.tc-filter .chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;}
+.tc-search{display:flex;flex-direction:column;gap:4px;flex:1 1 220px;}
+.tc-search input{font:inherit;font-size:16px;padding:9px 12px;border:2px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);width:100%;}
+.tc-search input:focus{outline:3px solid var(--teal-light);border-color:var(--teal);}
+.tc-count{flex-basis:100%;margin:0;min-height:1em;}
+.tc-group{margin:22px 0 8px;}
+.tc-list{display:grid;gap:10px;}
+details.tcard{border:2px solid var(--line);border-radius:10px;background:#fff;scroll-margin-top:84px;}
+details.tcard>summary{cursor:pointer;list-style:none;padding:12px 44px 12px 16px;position:relative;display:flex;flex-direction:column;gap:3px;border-radius:8px;}
+details.tcard>summary::-webkit-details-marker{display:none;}
+details.tcard>summary::after{content:"+";position:absolute;right:16px;top:10px;font-size:22px;font-weight:700;color:var(--teal);}
+details.tcard[open]>summary::after{content:"\2212";}
+details.tcard>summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px;}
+details.tcard[open]>summary{border-bottom:2px solid var(--line);border-radius:8px 8px 0 0;background:var(--soft);}
+.tc-name{font-weight:700;font-size:17px;color:var(--navy);}
+.tc-plain{font-size:14.5px;color:var(--muted);line-height:1.45;}
+.tc-body{padding:12px 16px 14px;}
+.tc-body h4{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal-2);margin:14px 0 6px;}
+.tc-body p.key{margin:0 0 4px;font-size:14px;}
+.tc-prompts{list-style:none;margin:0 !important;padding:0;display:grid;gap:6px;}
+.tc-prompts li{font-size:15.5px;line-height:1.5;}
+.tc-verb{display:inline-block;min-width:74px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:2px 8px;margin-right:6px;border-radius:4px;background:var(--teal-light);color:var(--teal-2);}
+.tc-verb-x{background:var(--rust-light);color:var(--rust);}
+.tc-routes{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.tc-route{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px 12px;}
+.tc-route p{font-size:15px;margin:4px 0 0;line-height:1.5;}
+.tc-label{font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
+.tc-frames{list-style:none;margin:0 !important;padding:0;display:grid;gap:5px;}
+.tc-frames li{font-size:15px;}
+.tc-frames b{display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:var(--navy);color:#fff;margin-right:6px;font-size:13px;}
+.tc-vocab{margin:10px 0 4px;}
+.tc-vocab .chip{font-size:13px;font-weight:500;}
+.tc-model p{font-size:15px;line-height:1.55;margin-bottom:8px;}
+.tc-m{display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;color:#fff;font-weight:700;font-size:13px;margin-right:6px;}
+.tc-t{background:var(--navy);} .tc-a{background:var(--teal);} .tc-g{background:var(--rust);}
+.tc-trap{background:var(--rust-light);border-left:4px solid var(--rust);border-radius:6px;padding:8px 12px;font-size:14.5px;margin:12px 0 0;}
+.sa-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;}
+.sa-actions[hidden],.tc-list[hidden],.tc-group[hidden],details.tcard[hidden]{display:none;}
+.sa-clock{font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;}
+@media (max-width:640px){
+  .tc-routes{grid-template-columns:1fr;}
+  .tc-verb{min-width:0;}
+}
+@media print{
+  .tc-tools,.sa-pick{display:none !important;}
+  details.tcard{break-inside:avoid;}
+  details.tcard .tc-body{display:block !important;}
+}

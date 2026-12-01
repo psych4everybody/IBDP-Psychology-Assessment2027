@@ -420,6 +420,12 @@
 },
 {
 "context": "Health and well-being",
+"question": "In the context of health and well-being, to what extent are cognitive models of one or more mental health disorders free from bias?",
+"area": "Cognitive models",
+"concept": "bias"
+},
+{
+"context": "Health and well-being",
 "question": "In the context of health and well-being, evaluate the role of bias in explaining cultural differences in the prevalence of one or more mental health disorders.",
 "area": "Cultural differences",
 "concept": "bias"
@@ -450,6 +456,12 @@
 },
 {
 "context": "Health and well-being",
+"question": "In the context of health and well-being, discuss the responsibility of psychologists when researching environmental factors in one or more mental health disorders.",
+"area": "Environmental factors",
+"concept": "responsibility"
+},
+{
+"context": "Health and well-being",
 "question": "In the context of health and well-being, evaluate the challenges of establishing causality when explaining changes in the prevalence of one or more health problems.",
 "area": "Prevalence of health problems",
 "concept": "causality"
@@ -471,6 +483,12 @@
 "question": "One claim in health and well-being psychology is that social learning places responsibility for a health problem on the individual rather than on their environment. Discuss this claim with reference to one or more health problems.",
 "area": "Social learning and health",
 "concept": "responsibility"
+},
+{
+"context": "Health and well-being",
+"question": "In the context of health and well-being, to what extent can research establish that social learning causes one or more health problems?",
+"area": "Social learning and health",
+"concept": "causality"
 },
 {
 "context": "Health and well-being",
@@ -498,6 +516,12 @@
 },
 {
 "context": "Health and well-being",
+"question": "In the context of health and well-being, evaluate how psychologists measure the effectiveness of one or more biological treatments for one mental health disorder.",
+"area": "Biological treatment for one disorder",
+"concept": "measurement"
+},
+{
+"context": "Health and well-being",
 "question": "In the context of health and well-being, evaluate the ways psychologists measure the effectiveness of one or more psychological treatments for one disorder.",
 "area": "Psychological treatment for one disorder",
 "concept": "measurement"
@@ -507,6 +531,12 @@
 "question": "One claim in health and well-being psychology is that a single perspective is not enough to explain the effectiveness of a psychological treatment. Discuss this claim with reference to one or more mental health disorders.",
 "area": "Psychological treatment for one disorder",
 "concept": "perspective"
+},
+{
+"context": "Health and well-being",
+"question": "One claim in health and well-being psychology is that psychological treatments produce lasting change. Discuss this claim with reference to one or more psychological treatments for one disorder.",
+"area": "Psychological treatment for one disorder",
+"concept": "change"
 },
 {
 "context": "Health and well-being",
@@ -666,6 +696,12 @@
 },
 {
 "context": "Human relationships",
+"question": "In the context of human relationships, to what extent does bias affect research into compliance techniques?",
+"area": "Compliance techniques",
+"concept": "bias"
+},
+{
+"context": "Human relationships",
 "question": "In the context of human relationships, evaluate the role of bias in research into conformity.",
 "area": "Conformity",
 "concept": "bias"
@@ -696,6 +732,12 @@
 },
 {
 "context": "Human relationships",
+"question": "One claim in human relationships psychology is that cultural dimensions can be measured reliably enough to explain behaviour. Discuss this claim with reference to one or more cultural dimensions.",
+"area": "Cultural dimensions",
+"concept": "measurement"
+},
+{
+"context": "Human relationships",
 "question": "In the context of human relationships, discuss the role of bias in research on social identity theory.",
 "area": "Social identity theory",
 "concept": "bias"
@@ -717,6 +759,12 @@
 "question": "One claim in human relationships psychology is that people who act as models in a group carry responsibility for the behaviour others learn from them. Discuss this claim with reference to social learning.",
 "area": "Social learning",
 "concept": "responsibility"
+},
+{
+"context": "Human relationships",
+"question": "In the context of human relationships, evaluate how social learning explains change in the norms of a group.",
+"area": "Social learning",
+"concept": "change"
 },
 {
 "context": "Human relationships",
@@ -801,6 +849,12 @@
 "question": "In the context of learning and cognition, discuss the responsibility of psychologists when operant conditioning is applied to change behaviour.",
 "area": "Conditioning (classical and operant)",
 "concept": "responsibility"
+},
+{
+"context": "Learning and cognition",
+"question": "In the context of learning and cognition, discuss the challenges of measuring learning in research on classical and operant conditioning.",
+"area": "Conditioning (classical and operant)",
+"concept": "measurement"
 },
 {
 "context": "Learning and cognition",
