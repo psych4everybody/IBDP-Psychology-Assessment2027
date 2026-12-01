@@ -397,7 +397,7 @@
 
   // ---------- the floating button and drawer ----------
   var DRAWER_CSS =
-    "#dnBtn{position:fixed;right:16px;bottom:16px;z-index:41;width:44px;height:44px;border-radius:50%;border:2px solid #2a6a92;background:#fff;color:#2a6a92;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(26,39,68,.22);padding:0}" +
+    "#dnBtn{position:fixed;right:16px;bottom:16px;z-index:51;width:44px;height:44px;border-radius:50%;border:2px solid #2a6a92;background:#fff;color:#2a6a92;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(26,39,68,.22);padding:0}" +
     "#dnBtn:hover{background:#e1f0f9}body:has(#sxBtn) #dnBtn{bottom:112px}body:has(#p4eBtn):not(:has(#sxBtn)) #dnBtn{bottom:68px}" +
     "#dnBtn .dn-dot{position:absolute;top:-3px;right:-3px;min-width:18px;height:18px;border-radius:9px;background:#a14a22;color:#fff;font:700 11px/18px Arial,sans-serif;padding:0 4px;box-sizing:border-box}" +
     "#dnBtn .dn-dot:empty{display:none}" +
@@ -423,6 +423,8 @@
     "html[data-theme=dark] #dnDrawer{box-shadow:-12px 0 40px rgba(0,0,0,.55)}" +
     "html[data-theme=dark] .dn-confirm button[data-act=yes]{background:#b8603a;border-color:#b8603a}" +
     "body.test-running #dnBtn,body.notespage #dnBtn,body:has(.t-overlay.show) #dnBtn{display:none}" +
+    // the Aa text size zooms the page body, so keep the zoomed drawer inside the screen
+    "html[data-ts='1'] #dnDrawer{width:min(400px,calc(100vw / 1.12))}html[data-ts='2'] #dnDrawer{width:min(400px,calc(100vw / 1.25))}html[data-ts='3'] #dnDrawer{width:min(400px,calc(100vw / 1.4))}" +
     "@media (max-width:600px){#dnBtn{right:10px}body:has(#sxBtn) #dnBtn{bottom:108px}#dnDrawer{padding:12px 12px 8px}}" +
     "@media print{#dnBtn,#dnDrawer{display:none}}";
 
