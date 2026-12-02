@@ -3896,9 +3896,9 @@
     "figure": null,
     "table": null,
     "themes": [
-     "Theme 1: Dependence on AI among younger participants. Younger participants described a high dependence on AI for both routine and complex tasks and openly admitted that they felt they were losing their ability to think deeply.",
-     "Theme 2: Independent problem-solving among older participants. Older participants preferred traditional, independent problem-solving to keep their cognitive skills sharp.",
-     "Theme 3: Shared concern about critical thinking. Participants across all age groups were concerned that relying on AI was reducing their ability to think critically and solve problems independently; younger participants were particularly concerned that easy access to AI reduced their inclination to engage in deep thinking."
+     "Theme 1: AI dependence. Participants described relying heavily on AI tools for routine and thinking tasks, sometimes in place of their own thinking. Heavy reliance was described most often by younger participants (17 to 25) and least often by older participants (46 and over).",
+     "Theme 2: Cognitive engagement. Participants worried that using AI reduced their need or willingness to think problems through for themselves. Younger participants worried they might not remember information or solve problems without AI, while older participants preferred traditional methods, such as reading several sources, which they felt kept their skills sharp.",
+     "Theme 3: Ethical concerns. Participants questioned how transparent and unbiased AI recommendations are, and some felt that AI could nudge them towards decisions they would not otherwise make."
     ],
     "quotes": null,
     "origin": "adapted",
