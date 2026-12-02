@@ -68,7 +68,7 @@
 "Describe/Explain the process of neuroplasticity with reference to one example of human behaviour.",
 "Describe/Explain the role of neuroplasticity in one example of human behaviour."
 ],
-"study": "Maguire et al. (2000); Kuhl et al. (2003); Merzenich et al. (1996)"
+"study": "Maguire et al. (2000); Woollett and Maguire (2011); Elbert et al. (1995)"
 },
 {
 "approach": "Biological approach",
@@ -100,7 +100,7 @@
 "q": [
 "Describe/Explain cognitive load theory with reference to one example of human behaviour."
 ],
-"study": "Sweller (1988)"
+"study": "Sweller and Cooper (1985)"
 },
 {
 "approach": "Cognitive approach",
@@ -828,7 +828,7 @@
 },
 {
 "context": "Learning and cognition",
-"question": "In the context of learning and cognition, evaluate the role of one or more cognitive biases in decision-making.",
+"question": "In the context of learning and cognition, evaluate how bias in research affects what we know about one or more cognitive biases in decision-making.",
 "area": "Cognitive biases",
 "concept": "bias"
 },
