@@ -33,7 +33,7 @@
    "explain": "Explain one strength or one limitation of biological reductionism with reference to one example of human behaviour.",
    "vocab": "Causation, Confounding Variables, Localization of Function, Holistic vs. Reductionist Approach",
    "study": "Scoville & Milner (1957)",
-   "study_how": "After HM's hippocampus was removed on both sides he could not form new long-term memories, which seems to reduce memory to one structure. Yet he could still learn new motor skills, which shows memory cannot be reduced to a single part of the brain.",
+   "study_how": "After surgery removed much of HM's hippocampus and nearby medial temporal lobe tissue on both sides, he could not form new long-term memories, which seems to reduce memory to one structure. Yet he could still learn new motor skills, which shows memory cannot be reduced to a single part of the brain.",
    "everyday": "A student's exam anxiety is put down only to \"too much cortisol\". The explanation ignores how much she worries about letting her family down and the pressure of her class ranking.",
    "earn": [
     "Defines it: explaining behaviour by its simplest biological parts (genes, hormones, neurotransmitters, brain structures).",
@@ -149,7 +149,7 @@
    "explain": "Explain the role of localization of function in explaining one human behaviour or cognitive process.",
    "vocab": "Hippocampus, Amygdala, Brain Lesion, Case Study, Anterograde Amnesia",
    "study": "Scoville & Milner (1957)",
-   "study_how": "After HM's hippocampus was removed on both sides he could no longer form new long-term memories of facts and events, but his short-term memory and his ability to learn motor skills were largely intact.",
+   "study_how": "After surgery removed much of HM's hippocampus and nearby medial temporal lobe tissue on both sides, he could no longer form new long-term memories of facts and events, but his short-term memory and his ability to learn motor skills were largely intact.",
    "everyday": "After a stroke that damages part of his left frontal lobe, a grandfather can understand what his family says but struggles to get his own words out.",
    "earn": [
     "Defines localization: particular brain areas are linked to particular functions.",
@@ -159,7 +159,7 @@
    ],
    "model": {
     "t": "Localization of function is the idea that particular areas of the brain are responsible for particular functions.",
-    "a": "HM had the hippocampus removed on both sides to treat his epilepsy (Scoville & Milner, 1957).",
+    "a": "HM had much of the hippocampus and nearby medial temporal lobe tissue removed on both sides to treat his epilepsy (Scoville & Milner, 1957).",
     "g": "This shows localization because after the surgery he could no longer form new long-term memories of facts and events, while his short-term memory was largely intact, so forming new long-term memories seems to depend on the hippocampus. He could still learn new motor skills, which shows other kinds of memory rely on other areas."
    },
    "trap": "Writing that memory is \"in\" the hippocampus. The hippocampus is needed to form new long-term memories; skills and older memories depend on other areas."
@@ -171,7 +171,7 @@
    "describe": "Describe neuroplasticity with reference to one example of human behaviour.",
    "explain": "Explain the role of neuroplasticity in one human behaviour.",
    "vocab": "Synaptic Pruning, Critical Period/Sensitive Period, Experience-Dependent Plasticity, Neural Pathways",
-   "study": "Maguire et al. (2000); Kuhl et al. (2003); Merzenich et al. (1996)",
+   "study": "Maguire et al. (2000); Woollett and Maguire (2011); Elbert et al. (1995)",
    "study_main": "Maguire et al. (2000)",
    "study_how": "London taxi drivers had larger posterior hippocampi than non-drivers, and the longer they had driven, the larger this area was.",
    "everyday": "A student starts learning the oud and practises every day. Over months the finger movements that once took effort become smooth, because the pathways that control them are used again and again and are strengthened.",
@@ -196,7 +196,7 @@
    "explain": "Explain the influence of neurotransmission on one human behaviour.",
    "vocab": "Synapse, Neurotransmitter, Receptor, Agonist / Antagonist, Reuptake, Acetylcholine",
    "study": "Antonova et al. (2011)",
-   "study_how": "Participants given scopolamine, which blocks acetylcholine receptors, were worse at learning locations in a virtual arena and showed less hippocampal activity than a placebo group.",
+   "study_how": "Participants given scopolamine, which blocks acetylcholine receptors, showed less hippocampal activity than a placebo group while learning locations in a virtual arena. Their memory scores did not differ significantly, so the study shows a change in brain activity, not worse memory.",
    "everyday": "A student drinks coffee late at night to keep revising. Caffeine blocks adenosine receptors, so the signal that normally builds up and makes us feel sleepy cannot bind, and he feels more alert.",
    "earn": [
     "Describes the process: signal reaches the end of the neuron, neurotransmitter is released, binds to receptors, then is broken down or taken back up.",
@@ -207,7 +207,7 @@
    "model": {
     "t": "Neurotransmission is how neurons communicate: a signal reaches the end of a neuron, neurotransmitters are released into the synapse, bind to receptors on the next neuron and change whether it fires, and are then broken down or taken back up.",
     "a": "Antonova et al. (2011) gave participants scopolamine, which blocks acetylcholine receptors, before a spatial learning task.",
-    "g": "This shows the influence of neurotransmission because scopolamine is an antagonist: it stops acetylcholine binding, so signalling in the hippocampus is weaker. The scopolamine group learned locations less well and showed less hippocampal activity, which suggests acetylcholine transmission is needed to encode new memories."
+    "g": "This shows the influence of neurotransmission because scopolamine is an antagonist: it stops acetylcholine binding, so signalling in the hippocampus is weaker. The scopolamine group showed less hippocampal activity while learning the locations, which suggests acetylcholine transmission plays a part in the brain activity behind encoding new memories. Their memory scores did not differ significantly, so the evidence is a change in brain activity, not worse memory."
    },
    "trap": "Spending the whole answer on the steps of the process and never reaching the behaviour. The example and the glue sentence earn the top band."
   },
@@ -264,8 +264,8 @@
    "describe": "Describe cognitive load theory with reference to one example of human behaviour.",
    "explain": "Explain the role of cognitive load theory in understanding one cognitive process.",
    "vocab": "Intrinsic Load, Extraneous Load, Germane Load, Working Memory Capacity",
-   "study": "Sweller (1988)",
-   "study_how": "Students who solved problems by searching for the answer learned the underlying rules less well than students who studied worked examples, because the search used up working memory.",
+   "study": "Sweller and Cooper (1985)",
+   "study_how": "Students who studied worked examples of algebra problems later solved similar problems faster and with fewer errors than students who had worked out the same problems for themselves. Sweller explained this as searching for the answer using up working memory that could otherwise go to learning the method.",
    "everyday": "A student revises with phone notifications popping up, music with lyrics playing, and a textbook page where the diagram is on one page and its labels are on the next.",
    "earn": [
     "Says working memory has a limited capacity.",
@@ -464,7 +464,7 @@
    "model": {
     "t": "Conformity is changing your behaviour or opinions to match those of a group. Normative conformity comes from wanting to be accepted; informational conformity comes from believing the group knows better.",
     "a": "In Asch's (1951) study, participants judged line lengths after hearing a group of confederates all give the same wrong answer.",
-    "g": "This shows normative conformity because the correct answer was obvious, so participants were not unsure. Many said afterwards that they went along to avoid standing out, so it was the pressure of a unanimous group, not new information, that changed their public answer."
+    "g": "This shows normative conformity because the correct answer was clear (people judging alone made errors on fewer than 1% of trials). Most participants said afterwards that they knew the answer but went along to avoid standing out, so it was the pressure of a unanimous group, not new information, that changed their public answer."
    },
    "trap": "Not naming the type. \"They wanted to fit in\" needs the term normative social influence."
   },
@@ -477,7 +477,7 @@
    "vocab": "Individualism-Collectivism, Power Distance, Uncertainty Avoidance, Ecological Fallacy",
    "study": "Hofstede (1980); Gerlach & Eriksson (2021)",
    "study_main": "Hofstede (1980)",
-   "study_how": "Work-values surveys from IBM employees in more than 50 countries showed consistent national differences, which Hofstede organised into dimensions such as individualism versus collectivism and power distance.",
+   "study_how": "Work-values surveys from IBM employees in about 40 countries (later extended to more than 50) showed consistent national differences, which Hofstede organised into dimensions such as individualism versus collectivism and power distance.",
    "everyday": "In a high power distance culture, students may accept a teacher's marking without question in class. In a low power distance culture, students may challenge the same mark openly.",
    "earn": [
     "Names and defines one dimension.",

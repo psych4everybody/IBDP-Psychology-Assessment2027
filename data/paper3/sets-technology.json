@@ -1149,7 +1149,7 @@
     "method": "Interviews (follow-up to a survey)",
     "title": "Conversations about AI use and thinking",
     "text": [
-     "A study of participants in the United Kingdom investigated whether the amount of AI tool use was related to cognitive offloading (using external tools to handle mental tasks that people could otherwise complete themselves) and to critical thinking. A total of 666 participants were recruited online through various social media platforms. They ranged from high school graduates to people with doctoral degrees and came from a variety of professional fields. When signing up, participants were told that their names and identities would be kept secure and would not be published.",
+     "A study of participants in the United Kingdom investigated whether the amount of AI tool use was related to cognitive offloading (using external tools to handle mental tasks that people could otherwise complete themselves) and to critical thinking. A total of 666 participants were recruited online through various social media platforms. They ranged from high school graduates to people with doctoral degrees and came from a variety of professional fields. Participants gave informed consent, and all data were anonymised to protect confidentiality.",
      "All participants completed a questionnaire of 23 prompts on a 6-point Likert scale, measuring how often they used AI tools, how heavily they relied on digital devices for memory and problem-solving, and how they used critical thinking skills in everyday situations. The researchers then selected a smaller subset of 50 participants for more detailed one-on-one conversations, in which participants described their daily routines and explained how AI influenced their problem-solving and decision-making. The conversations were transcribed word for word and systematically coded to find overarching patterns and themes about cognitive dependence. For analysis, participants were grouped by age: younger (17 to 25 years), middle-aged (26 to 45 years) and older (46 years and older)."
     ],
     "figure": null,
@@ -1315,7 +1315,7 @@
      "Leading topics and demand characteristics: conversations focused on how AI influenced problem-solving may signal that the researchers expected a negative effect; neutral, open questions that also ask about benefits of AI would reduce participant bias.",
      "Coding by age group: because participants were grouped by age, coders' expectations about younger and older people could influence interpretation; coding transcripts without knowing the participant's age group would reduce this.",
      "Sampling bias: recruiting online through social media platforms may attract heavy technology users or people with strong views about AI; using a wider range of recruitment methods would reduce this.",
-     "Credit the existing step against participant bias: keeping identities secure reduces social desirability, and this could be strengthened by an interviewer not linked to the study's hypothesis.",
+     "Credit the existing step against participant bias: anonymising the data reduces social desirability, and this could be strengthened by an interviewer not linked to the study's hypothesis.",
      "Reflexivity: the researchers could report their own views on AI and how these might have shaped the conversations and themes."
     ]
    },
@@ -1363,7 +1363,7 @@
     "I identified specific risks of bias in Source 3, such as the unexplained selection of 50 interviewees or coding by researchers interested in cognitive offloading.",
     "I explained how each bias could be avoided, for example random or purposive selection, several coders, blind coding or neutral questions.",
     "I discussed both researcher bias and participant bias.",
-    "I recognised what the researchers already did to reduce bias, such as keeping identities secure.",
+    "I recognised what the researchers already did to reduce bias, such as anonymising the data.",
     "I wrote in developed paragraphs, not a numbered list."
    ],
    "q4": [

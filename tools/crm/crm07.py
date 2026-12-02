@@ -71,7 +71,7 @@ P.card("rd-4", """<h2>Case studies</h2>
 
 P.card("rd-5", f"""<h2>Key study: H.M., a case study of memory</h2>
 {table(None, [
- ["Background", "In 1953, a young man known in research as H.M. (Henry Molaison) had surgery to treat severe epilepsy. Parts of the medial temporal lobes on both sides of his brain, including most of the hippocampus, were removed."],
+ ["Background", "In 1953, a young man known in research as H.M. (Henry Molaison) had surgery to treat severe epilepsy. Parts of the medial temporal lobes on both sides of his brain, including much of the hippocampus, were removed (later scans showed that about half of the hippocampus remained)."],
  ["What was found", "His epilepsy improved, but he was left with severe difficulty forming new long-term memories of facts and events, while his short-term memory, his intelligence and many older memories were largely intact. Later testing by Brenda Milner showed that he could improve at a new motor skill, mirror drawing, over several days without remembering having practised it."],
  ["Methods used", "Researchers studied H.M. for decades, using memory tests, observation, interviews and, later, brain scans."],
  ["Conclusion", "Different kinds of memory depend on different brain systems: the hippocampus is needed to form new memories of facts and events, but not to learn skills."],
